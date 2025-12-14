@@ -11,6 +11,7 @@
 			font-size: 30px
 			font-weight: 400
 			margin-bottom: 54px
+			line-height: 1.5
 			span
 				display: block
 				font-size: 14px
@@ -70,3 +71,95 @@
 		padding: 16px 26px 0
 		height: 100px
 		
+.main-news
+	&__item
+		border-bottom: 1px solid v.$border-color
+		&:last-child
+			border-bottom: none
+	&__inner
+		padding: 21px 0
+		display: flex
+		gap: 64px
+		position: relative
+	&__meta
+		width: 110px
+	&__date
+		display: block
+		font-size: 16px
+		color: v.$gray
+		margin-bottom: 8px
+		svg
+			width: 16px
+			position: relative
+			top: -2px
+			margin-right: 2px
+			path
+				fill: v.$gray
+	&__tag
+		font-size: 12px
+		color: v.$white
+		display: inline-block
+		background: v.$main
+		padding: 4px 10px
+		border-radius: 100vmax
+	&__title
+		padding-top: 8px
+		width: calc(100% - 173px)
+		& > a
+			color: v.$text-color
+			display: block
+			height: 100%
+			position: relative
+			.more
+				position: absolute
+				right: 0
+				bottom: -6px
+				font-size: 18px
+				color: v.$main
+				display: flex
+				align-items: center
+				svg
+					width: 12px
+					margin-left: 6px
+					transform: rotate(-90deg)
+					position: relative
+					top: 1px
+					path
+						fill: v.$main
+		span
+			display: block
+			font-size: 16px
+			margin-top: 8px
+
+.main-advantage
+	&__list
+		display: flex
+		justify-content: center
+		gap: 60px
+	&__item
+		width: calc(100% / 4 - 45px)
+	&__header
+		display: flex
+		align-items: center
+		margin-bottom: 14px
+	&__icon
+		width: 60px
+		margin-right: 17px
+	&__title
+		font-size: 24px
+		font-weight: 400
+		margin-bottom: 12px
+	&__details
+		padding-left: 20px
+	&__detail
+		padding-left: 14px
+		margin-bottom: 12px
+		line-height: 1.5
+		position: relative
+		&::before
+			content: '●'
+			color: v.$main
+			position: absolute
+			left: 0
+			top: 4px
+			font-size: 10px

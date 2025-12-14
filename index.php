@@ -48,39 +48,49 @@
     <section class="main-news">
         <div class="l-inner">
             <h2>最新のお知らせ<span>LATEST NEWS</span></h2>
-            <ul>
-                <li>
-                    <a href="">
-                        <div>
-                            <time datetime="2024-05-01">2024.05.01</time>
-                            <div class="tag">セミナー/登壇</div>
+            <ul class="main-news__list">
+                <li class="main-news__item">
+                    <div href="" class="main-news__inner">
+                        <div class="main-news__meta">
+                            <time datetime="2024-05-01" class="main-news__date"><?php include get_template_directory() . '/svg/clock.svg'; ?>2024.05.01</time>
+                            <div class="main-news__tag">セミナー/登壇</div>
                         </div>
-                        <div>
-                            沖縄商工会議所主催 年末調整セミナー開催のお知らせ
+                        <div class="main-news__title">
+                            <a href="">
+                                沖縄商工会議所主催 年末調整セミナー開催のお知らせ
+                                <div class="more">
+                                    more <?php include get_template_directory() . '/svg/arrow.svg'; ?>
+                                </div>
+                            </a>
                         </div>
-                    </a>
+                    </div>
                 </li>
-                <li>
-                    <a href="">
-                        <div>
-                            <time datetime="2024-05-01">2024.05.01</time>
-                            <div class="tag">セミナー/登壇</div>
+                <li class="main-news__item">
+                    <div class="main-news__inner">
+                        <div class="main-news__meta">
+                            <time datetime="2024-05-01" class="main-news__date"><?php include get_template_directory() . '/svg/clock.svg'; ?>2024.05.01</time>
+                            <div class="main-news__tag">セミナー/登壇</div>
                         </div>
-                        <div>
-                            沖縄商工会議所主催 年末調整セミナー開催のお知らせ
+                        <div class="main-news__title">
+                            <a href="">
+                                沖縄商工会議所主催 年末調整セミナー開催のお知らせ
+                                <div class="more">
+                                    more <?php include get_template_directory() . '/svg/arrow.svg'; ?>
+                                </div>
+                            </a>
                         </div>
-                    </a>
+                    </div>
                 </li>
-                <li>
-                    <a href="">
-                        <div>
-                            <time datetime="2024-05-01">2024.05.01</time>
-                            <div class="tag">セミナー/登壇</div>
+                <li class="main-news__item">
+                    <div class="main-news__inner">
+                        <div class="main-news__meta">
+                            <time datetime="2024-05-01" class="main-news__date"><?php include get_template_directory() . '/svg/clock.svg'; ?>2024.05.01</time>
+                            <div class="main-news__tag">セミナー/登壇</div>
                         </div>
-                        <div>
-                            コザ信用金庫主催の<相続相談会>を担当しています<span>次回の開催予定はこちらをご覧ください。</span>
+                        <div class="main-news__title">
+                            コザ信用金庫主催の<相続相談会>を担当しています<span>次回の開催予定は<a href="">こちら</a>をご覧ください。</span>
                         </div>
-                    </a>
+                    </div>
                 </li>
             </ul>
         </div>
@@ -88,17 +98,55 @@
     <section class="main-advantage">
         <div class="l-inner">
             <h2>コザ会計事務所が選ばれる<br>4つの理由<span>ADVANTAGE</span></h2>
-            <ul>
-                <li>
-                    <div>
-                        <div class="icon">
+            <ul class="main-advantage__list">
+                <li class="main-advantage__item">
+                    <div class="main-advantage__header">
+                        <div class="main-advantage__icon">
                             <img src="<?php echo $path ?>/images/adv_icon01.png" alt="">
                         </div>
-                        <h3>相談しやすい</h3>
+                        <h3 class="main-advantage__title">相談しやすい</h3>
                     </div>
-                    <ul>
-                        <li>所長・スタッフの腰が低い</li>
-                        <li>士業特有の圧迫感がない</li>
+                    <ul class="main-advantage__details">
+                        <li class="main-advantage__detail">所長・スタッフの<br>腰が低い</li>
+                        <li class="main-advantage__detail">士業特有の圧迫感がない</li>
+                    </ul>
+                </li>
+                <li class="main-advantage__item">
+                    <div class="main-advantage__header">
+                        <div class="main-advantage__icon">
+                            <img src="<?php echo $path ?>/images/adv_icon02.png" alt="">
+                        </div>
+                        <h3 class="main-advantage__title">会計を重視</h3>
+                    </div>
+                    <ul class="main-advantage__details">
+                        <li class="main-advantage__detail">クラウド会計が得意</li>
+                        <li class="main-advantage__detail">会計を経営に活かす</li>
+                    </ul>
+                </li>
+                <li class="main-advantage__item">
+                    <div class="main-advantage__header">
+                        <div class="main-advantage__icon">
+                            <img src="<?php echo $path ?>/images/adv_icon03.png" alt="">
+                        </div>
+                        <h3 class="main-advantage__title">給与ソフトが安い</h3>
+                    </div>
+                    <ul class="main-advantage__details">
+                        <li class="main-advantage__detail">月額550円</li>
+                        <li class="main-advantage__detail">使いやすさ◎</li>
+                        <li class="main-advantage__detail">詳細は<a href="">こちら</a></li>
+                    </ul>
+                </li>
+                <li class="main-advantage__item">
+                    <div class="main-advantage__header">
+                        <div class="main-advantage__icon">
+                            <img src="<?php echo $path ?>/images/adv_icon04.png" alt="">
+                        </div>
+                        <h3 class="main-advantage__title">相続に強い</h3>
+                    </div>
+                    <ul class="main-advantage__details">
+                        <li class="main-advantage__detail">経験豊富</li>
+                        <li class="main-advantage__detail">税理士が対応</li>
+                        <li class="main-advantage__detail">わかりやすさ◎</li>
                     </ul>
                 </li>
             </ul>
