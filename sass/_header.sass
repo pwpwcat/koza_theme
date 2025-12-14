@@ -3,54 +3,57 @@
 @use "variables" as v
 
 .header
-	z-index: 10
-	width: 100%
-	position: fixed
-
+	padding: 0 200px 0
 	&__inner
 		display: flex
 		justify-content: space-between
 		align-items: center
-		padding: 12px 0
-		height: 39px
-		background-color: v.$main
-
-		@media (min-width: 992px)
-			padding: 0 30px
-			height: 54px
-
-	&__logo
-		width: 150px
-		display: none
-
-		@media (min-width: 992px)
-			width: 195px
-			display: block
-
-	&__left
 		position: relative
-
-	&__sns
-		position: unset
+		padding-top: 48px
+		max-width: 1514px
+		margin: 0 auto
+	&__logo
+		width: 250px
+	&__nav
+		width: 100%
+	&__utilityNav
+		position: absolute
+		top: 0
+		right: 0
+	.utilityNav
 		display: flex
-		align-items: center
-		justify-content: right
-		top: -5px
-
-		@media (min-width: 992px)
-			position: relative
-
-	&__headNav
-		display: none
-
-		@media (min-width: 992px)
-			display: flex
-
-	.headNav
+		justify-content: flex-end
 		&__item
-			list-style: none
-
-			a
-				color: v.$white
-				display: block
-				padding: 20px 10px
+			text-align: center
+			width: 150px
+			background: v.$main
+			&:last-child
+				background: v.$sub
+		&__link
+			display: block
+			color: v.$white
+			font-size: 18px
+			padding: 6px 0
+	&__mainNav
+		display: flex
+		justify-content: flex-end
+		gap: 72px
+	.mainNav
+		&__item
+			text-align: center
+			&.contact
+				text-align: left
+				span
+					font-size: 12px
+					display: block
+					margin-bottom: 5px
+					color: v.$text-color
+				svg
+					margin-left: 30px
+		&__link
+			color: v.$text-color
+			display: block
+		&__en
+			font-size: 12px
+			display: block
+			margin-top: 10px

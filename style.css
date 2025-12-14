@@ -9,7 +9,7 @@ html {
 
 body, h1, h2, h3, h4, h5, p, li, a, button, div {
   letter-spacing: 1px;
-  font-size: 14px;
+  font-size: 18px;
   font-family: Yu Gothic UI, sans-serif;
 }
 
@@ -27,6 +27,9 @@ a {
   cursor: pointer;
   color: #3FA9F5;
 }
+a:hover {
+  opacity: 0.6;
+}
 
 img {
   max-width: 100%;
@@ -37,7 +40,6 @@ img {
 p {
   color: #000;
   line-height: 1.7;
-  font-size: 18px;
   font-family: Yu Gothic UI, sans-serif;
 }
 
@@ -129,64 +131,74 @@ p {
 }
 
 .header {
-  z-index: 10;
-  width: 100%;
-  position: fixed;
+  padding: 0 200px 0;
 }
 .header__inner {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 12px 0;
-  height: 39px;
-  background-color: #6CA0FF;
-}
-@media (min-width: 992px) {
-  .header__inner {
-    padding: 0 30px;
-    height: 54px;
-  }
+  position: relative;
+  padding-top: 48px;
+  max-width: 1514px;
+  margin: 0 auto;
 }
 .header__logo {
-  width: 150px;
-  display: none;
+  width: 250px;
 }
-@media (min-width: 992px) {
-  .header__logo {
-    width: 195px;
-    display: block;
-  }
+.header__nav {
+  width: 100%;
 }
-.header__left {
-  position: relative;
+.header__utilityNav {
+  position: absolute;
+  top: 0;
+  right: 0;
 }
-.header__sns {
-  position: unset;
+.header .utilityNav {
   display: flex;
-  align-items: center;
-  justify-content: right;
-  top: -5px;
+  justify-content: flex-end;
 }
-@media (min-width: 992px) {
-  .header__sns {
-    position: relative;
-  }
+.header .utilityNav__item {
+  text-align: center;
+  width: 150px;
+  background: #6CA0FF;
 }
-.header__headNav {
-  display: none;
+.header .utilityNav__item:last-child {
+  background: #00C6C5;
 }
-@media (min-width: 992px) {
-  .header__headNav {
-    display: flex;
-  }
-}
-.header .headNav__item {
-  list-style: none;
-}
-.header .headNav__item a {
-  color: #fff;
+.header .utilityNav__link {
   display: block;
-  padding: 20px 10px;
+  color: #fff;
+  font-size: 18px;
+  padding: 6px 0;
+}
+.header__mainNav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 72px;
+}
+.header .mainNav__item {
+  text-align: center;
+}
+.header .mainNav__item.contact {
+  text-align: left;
+}
+.header .mainNav__item.contact span {
+  font-size: 12px;
+  display: block;
+  margin-bottom: 5px;
+  color: #000;
+}
+.header .mainNav__item.contact svg {
+  margin-left: 30px;
+}
+.header .mainNav__link {
+  color: #000;
+  display: block;
+}
+.header .mainNav__en {
+  font-size: 12px;
+  display: block;
+  margin-top: 10px;
 }
 
 .sns-link {

@@ -23,62 +23,31 @@
         <div class="header__inner">
             <div class="header__logo">
                 <a href="<?php echo home_url(); ?>">
-                    <img src="<?php echo $pass ?>/images/logo.png" alt="星野先生は今日も走る！">
+                    <img src="<?php echo $pass ?>/images/logo.png" alt="<?php bloginfo('name'); ?>" class="img-responsive">
                 </a>
             </div>
-            <div class="header__left">
-                <ul class="header__headNav headNav">
-                    <li class="headNav__item"><a href="#news">最新情報</a></li>
-                    <li class="headNav__item"><a href="#trailer">予告編</a></li>
-                    <li class="headNav__item"><a href="#introduction">イントロダクション</a></li>
-                    <li class="headNav__item"><a href="#story">ストーリー</a></li>
-                    <li class="headNav__item"><a href="#cast">キャスト</a></li>
-                    <li class="headNav__item"><a href="#staff">スタッフ</a></li>
-                    <li class="headNav__item"><a href="#theater">劇場情報</a></li>
-                    <li class="headNav__item"><a href="#contact">お問い合わせ</a></li>
+            <nav class="header__nav">
+                <ul class="header__utilityNav utilityNav">
+                    <li class="utilityNav__item"><a href="/contact" class="utilityNav__link">お問い合わせ</a></li>
+                    <li class="utilityNav__item"><a href="/recruit" class="utilityNav__link">採用情報</a></li>
                 </ul>
-            </div>
-            <button class="header__ham ham" id="js-ham">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+                <ul class="header__mainNav mainNav">
+                    <li class="mainNav__item">
+                        <a href="" class="mainNav__link">料金・サービス<span class="mainNav__en">PRICE / SERVICE</span></a>
+                    </li>
+                    <li class="mainNav__item">
+                        <a href="" class="mainNav__link">事務所紹介<span class="mainNav__en">OFFICE</span></a>
+                    </li>
+                    <li class="mainNav__item">
+                        <a href="" class="mainNav__link">お知らせ<span class="mainNav__en">NEWS</span></a>
+                    </li>
+                    <li class="mainNav__item contact">
+                        <a href="tel:098-933-6331">
+                            <span>平日9:00〜17:30</span>
+                            <?php include get_template_directory() . '/svg/tel.svg'; ?>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
         </div>
-        <nav class="header__nav nav" id="js-nav">
-            <ul class="nav__items navItems">
-                <li class="nav__item"><a href="#news">最新情報</a></li>
-                <li class="nav__item"><a href="#trailer">予告編</a></li>
-                <li class="nav__item"><a href="#introduction">イントロダクション</a></li>
-                <li class="nav__item"><a href="#story">ストーリー</a></li>
-                <li class="nav__item"><a href="#cast">キャスト</a></li>
-                <li class="nav__item"><a href="#staff">スタッフ</a></li>
-                <li class="nav__item"><a href="#theater">劇場情報</a></li>
-                <li class="nav__item"><a href="#contact">お問い合わせ</a></li>
-                <!-- <li class="nav__item sns">
-                    <a href="https://x.com/WRA6NwO4eL59080" target="_blank" rel="noopener">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                            <path d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64zm297.1 84L257.3 234.6 379.4 396H283.8L209 298.1 123.3 396H75.8l111-126.9L69.7 116h98l67.7 89.5L313.6 116h47.5zM323.3 367.6L153.4 142.9H125.1L296.9 367.6h26.3z" />
-                        </svg>
-                    </a>
-                </li> -->
-            </ul>
-        </nav>
     </header>
-    <!-- <div class="sns-link">
-        <ul>
-            <li>
-                <a href="https://x.com/WRA6NwO4eL59080" target="_blank" rel="noopener">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                        <path d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64zm297.1 84L257.3 234.6 379.4 396H283.8L209 298.1 123.3 396H75.8l111-126.9L69.7 116h98l67.7 89.5L313.6 116h47.5zM323.3 367.6L153.4 142.9H125.1L296.9 367.6h26.3z" />
-                    </svg>
-                </a>
-            </li>
-        </ul>
-    </div> -->
-    <div class="page-top">
-        <a href="#top">
-            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e8eaed">
-                <path d="m357-384 123-123 123 123 57-56-180-180-180 180 57 56ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z" />
-            </svg>
-        </a>
-    </div>
