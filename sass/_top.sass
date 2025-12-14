@@ -9,12 +9,12 @@
 		h2
 			text-align: center
 			font-size: 30px
-			font-weight: 400
 			margin-bottom: 54px
 			line-height: 1.5
 			span
 				display: block
 				font-size: 14px
+				font-family: v.$main-font
 				margin-top: 16px
 				color: v.$main
 
@@ -163,3 +163,62 @@
 			left: 0
 			top: 4px
 			font-size: 10px
+
+.main-price
+	&__subtitle
+		font-size: 24px
+		text-align: center
+		margin-bottom: 60px
+	&__list
+		display: flex
+		justify-content: center
+		gap: 20px
+		margin-bottom: 70px
+	&__item
+		width: calc(100% / 4 - 15px)
+		height: 618px
+		border-top: 14px solid v.$sub
+		background: v.$white
+		border-radius: 0 0 15px 15px
+		box-shadow: 7px 7px 5px rgba(0,0,0, 0.1)
+		overflow: hidden
+		&:nth-child(odd)
+			border-top-color: v.$main
+			.main-price__title::after
+				background: v.$main !important
+	&__icon
+		width: 108px
+		margin: 60px auto 60px
+	&__title
+		text-align: center
+		font-size: 21px
+		padding-bottom: 36px
+		margin-bottom: 40px
+		position: relative
+		&::after
+			content: ''
+			display: block
+			width: 60px
+			height: 1px
+			background: v.$sub
+			position: absolute
+			bottom: 0
+			left: 50%
+			transform: translateX(-50%)
+	&__description
+		padding: 0 20px
+		margin-bottom: 8px
+	&__fees
+		padding: 0 20px
+	&__feeAmount
+		font-size: 29px
+		margin-left: 20px
+		line-height: 1.8
+	&__feeUnit
+		font-size: 14px
+		margin-left: 2px
+		color: v.$gray
+		position: relative
+		top: -3px
+		&.black
+			color: v.$black

@@ -155,19 +155,83 @@
     <section class="main-price">
         <div class="l-inner">
             <h2>料金・サービス<span>PRICE / SERVICE</span></h2>
-            <h3>法人・個人事業主のお客様</h3>
-            <ul>
-                <li>
-                    <div>
+            <h3 class="main-price__subtitle">法人・個人事業主のお客様</h3>
+            <ul class="main-price__list">
+                <li class="main-price__item">
+                    <div class="main-price__icon">
                         <img src="<?php echo $path ?>/images/price_icon01.png" alt="">
                     </div>
-                    <h3>税務顧問</h3>
-                    <p>税理士事務所の一般的な顧問契約です。</p>
-                    <div>
-                        <div>［月次報酬］</div>
-                        <div>22,000<span>円〜 /月</span></div>
-                        <div>［決算申告報酬］</div>
-                        <div>132,000<span>円〜 /月</span></div>
+                    <h3 class="main-price__title">税務顧問</h3>
+                    <p class="main-price__description">税理士事務所の一般的な顧問契約です。</p>
+                    <div class="main-price__fees">
+                        <div class="main-price__feeLabel">［月次報酬］</div>
+                        <div class="main-price__feeAmount">22,000<span class="main-price__feeUnit">円〜 /月</span></div>
+                        <div class="main-price__feeLabel">［決算申告報酬］</div>
+                        <div class="main-price__feeAmount">132,000<span class="main-price__feeUnit">円〜 /月</span></div>
+                    </div>
+                </li>
+                <li class="main-price__item">
+                    <div class="main-price__icon">
+                        <img src="<?php echo $path ?>/images/price_icon02.png" alt="">
+                    </div>
+                    <h3 class="main-price__title">税務顧問</h3>
+                    <p class="main-price__description">税理士事務所の一般的な顧問契約です。</p>
+                    <div class="main-price__fees">
+                        <div class="main-price__feeLabel">［月次報酬］</div>
+                        <div class="main-price__feeAmount">22,000<span class="main-price__feeUnit">円〜 /月</span></div>
+                        <div class="main-price__feeLabel">［決算申告報酬］</div>
+                        <div class="main-price__feeAmount">132,000<span class="main-price__feeUnit">円〜 /月</span></div>
+                    </div>
+                </li>
+                <li class="main-price__item">
+                    <div class="main-price__icon">
+                        <img src="<?php echo $path ?>/images/price_icon03.png" alt="">
+                    </div>
+                    <h3 class="main-price__title">税務顧問</h3>
+                    <p class="main-price__description">税理士事務所の一般的な顧問契約です。</p>
+                    <div class="main-price__fees">
+                        <div class="main-price__feeLabel">［月次報酬］</div>
+                        <div class="main-price__feeAmount">22,000<span class="main-price__feeUnit">円〜 /月</span></div>
+                        <div class="main-price__feeLabel">［決算申告報酬］</div>
+                        <div class="main-price__feeAmount">132,000<span class="main-price__feeUnit">円〜 /月</span></div>
+                    </div>
+                </li>
+                <li class="main-price__item">
+                    <div class="main-price__icon">
+                        <img src="<?php echo $path ?>/images/price_icon04.png" alt="">
+                    </div>
+                    <h3 class="main-price__title">補助金コンサルティング</h3>
+                    <p class="main-price__description">顧問契約のお客様限定のオプションサービスです。</p>
+                    <div class="main-price__fees">
+                        <div class="main-price__feeLabel">［［採択報酬］</div>
+                        <div class="main-price__feeAmount">10<span class="main-price__feeUnit black">% （着手金なし）</span></div>
+                    </div>
+                </li>
+            </ul>
+            <h3 class="main-price__subtitle">相続のお客様</h3>
+            <ul class="main-price__list">
+                <li class="main-price__item">
+                    <div class="main-price__icon">
+                        <img src="<?php echo $path ?>/images/price_icon05.png" alt="">
+                    </div>
+                    <h3 class="main-price__title">税務顧問</h3>
+                    <p class="main-price__description">税理士事務所の一般的な顧問契約です。</p>
+                    <div class="main-price__fees">
+                        <div class="main-price__feeLabel">［月次報酬］</div>
+                        <div class="main-price__feeAmount">22,000<span class="main-price__feeUnit">円〜 /月</span></div>
+                        <div class="main-price__feeLabel">［決算申告報酬］</div>
+                        <div class="main-price__feeAmount">132,000<span class="main-price__feeUnit">円〜 /月</span></div>
+                    </div>
+                </li>
+                <li class="main-price__item">
+                    <div class="main-price__icon">
+                        <img src="<?php echo $path ?>/images/price_icon06.png" alt="">
+                    </div>
+                    <h3 class="main-price__title">相続コンサルティング</h3>
+                    <p class="main-price__description">法人設立から相続対策まで、方策をアドバイスします。</p>
+                    <div class="main-price__fees">
+                        <div class="main-price__feeLabel">［コンサルティング報酬］</div>
+                        <div class="main-price__feeAmount">165,000<span class="main-price__feeUnit">円〜</span></div>
                     </div>
                 </li>
             </ul>
