@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="ja">
-<?php $pass = get_template_directory_uri(); ?>
+<?php $path = get_template_directory_uri(); ?>
 
 <head>
     <meta charset="<?php bloginfo('charset'); ?>">
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
-    <link rel="stylesheet" href="<?php echo $pass ?>/css/reset.css">
+    <link rel="stylesheet" href="<?php echo $path ?>/css/reset.css">
     <link rel="stylesheet" href="<?php echo get_stylesheet_uri(); ?>">
     <?php wp_head(); ?>
 </head>
@@ -23,7 +23,7 @@
         <div class="header__inner">
             <div class="header__logo">
                 <a href="<?php echo home_url(); ?>">
-                    <img src="<?php echo $pass ?>/images/logo.png" alt="<?php bloginfo('name'); ?>" class="img-responsive">
+                    <img src="<?php echo $path ?>/images/logo.png" alt="<?php bloginfo('name'); ?>" class="img-responsive">
                 </a>
             </div>
             <nav class="header__nav">

@@ -2,54 +2,45 @@
 @use "setting" as s
 @use "variables" as v
 
-.sns-link
-	mix-blend-mode: hard-light
-	position: fixed
-	left: 10px
-	bottom: 10px
-	z-index: 9999
-	@media (max-width: 991px)
-		display: none
-	a
-		position: relative
-		top: 0
-		svg
-			width: 40px
-			height: 40px
-			path
-				fill: v.$main
-		&:hover
-			top: -6px
-
-
-.page-top
-	mix-blend-mode: hard-light
-	position: fixed
-	right: 10px
-	bottom: 10px
-	opacity: 0
-	transition: all .3s
-	z-index: 9999
-	&.to-top
-		opacity: 1
-	a
-		position: relative
-		top: 0
-		svg
-			width: 40px
-			height: 40px
-			path
-				fill: v.$main
-		&:hover
-			top: -6px
-		
-	
-
 .footer
-	width: 100%
-	text-align: center
-	background: v.$main
-	padding: 15px 0
-
-	small
-		color: #fff
+	padding: 43px 50px
+	&__inner
+		max-width: 1819px
+		margin: 0 auto
+		display: flex
+		justify-content: center
+		align-items: flex-start
+	&__left
+		width: 100%
+	&__leftTop
+		display: flex
+	&__logo
+		width: 222px
+		margin-right: 53px
+	&__certification
+		margin-top: 9px
+		p,a
+			font-size: 12px
+	&__address
+		font-size: 12px
+		margin-top: 20px
+	&__right
+		width: 255px
+		text-align: right
+	&__sns
+		display: flex
+		justify-content: flex-end
+		gap: 14px
+		margin-bottom: 24px
+	.sns
+		&__item
+			width: 31px
+			a
+				display: block
+	&__officeLink
+		font-size: 16px
+		display: block
+	&__copy
+		display: block
+		font-size: 14px
+		margin-top: 75px

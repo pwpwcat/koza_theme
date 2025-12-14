@@ -7,8 +7,7 @@ html {
   scroll-behavior: smooth;
 }
 
-body, h1, h2, h3, h4, h5, p, li, a, button, div {
-  letter-spacing: 1px;
+body {
   font-size: 18px;
   font-family: Yu Gothic UI, sans-serif;
 }
@@ -201,68 +200,60 @@ p {
   margin-top: 10px;
 }
 
-.sns-link {
-  mix-blend-mode: hard-light;
-  position: fixed;
-  left: 10px;
-  bottom: 10px;
-  z-index: 9999;
-}
-@media (max-width: 991px) {
-  .sns-link {
-    display: none;
-  }
-}
-.sns-link a {
-  position: relative;
-  top: 0;
-}
-.sns-link a svg {
-  width: 40px;
-  height: 40px;
-}
-.sns-link a svg path {
-  fill: #6CA0FF;
-}
-.sns-link a:hover {
-  top: -6px;
-}
-
-.page-top {
-  mix-blend-mode: hard-light;
-  position: fixed;
-  right: 10px;
-  bottom: 10px;
-  opacity: 0;
-  transition: all 0.3s;
-  z-index: 9999;
-}
-.page-top.to-top {
-  opacity: 1;
-}
-.page-top a {
-  position: relative;
-  top: 0;
-}
-.page-top a svg {
-  width: 40px;
-  height: 40px;
-}
-.page-top a svg path {
-  fill: #6CA0FF;
-}
-.page-top a:hover {
-  top: -6px;
-}
-
 .footer {
-  width: 100%;
-  text-align: center;
-  background: #6CA0FF;
-  padding: 15px 0;
+  padding: 43px 50px;
 }
-.footer small {
-  color: #fff;
+.footer__inner {
+  max-width: 1819px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+.footer__left {
+  width: 100%;
+}
+.footer__leftTop {
+  display: flex;
+}
+.footer__logo {
+  width: 222px;
+  margin-right: 53px;
+}
+.footer__certification {
+  margin-top: 9px;
+}
+.footer__certification p, .footer__certification a {
+  font-size: 12px;
+}
+.footer__address {
+  font-size: 12px;
+  margin-top: 20px;
+}
+.footer__right {
+  width: 255px;
+  text-align: right;
+}
+.footer__sns {
+  display: flex;
+  justify-content: flex-end;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.footer .sns__item {
+  width: 31px;
+}
+.footer .sns__item a {
+  display: block;
+}
+.footer__officeLink {
+  font-size: 16px;
+  display: block;
+}
+.footer__copy {
+  display: block;
+  font-size: 14px;
+  margin-top: 75px;
 }
 
 .home main {

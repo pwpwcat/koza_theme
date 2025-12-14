@@ -1,5 +1,5 @@
 <?php get_header(); ?>
-<?php $pass = get_template_directory_uri(); ?>
+<?php $path = get_template_directory_uri(); ?>
 
 <main id="top">
 
