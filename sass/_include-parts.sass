@@ -1,5 +1,6 @@
 @charset "utf-8"
 @use "setting" as s
+@use "variables" as v
 
 // 全ページ共通クラス
 
@@ -62,11 +63,35 @@
 		color: #777
 		font-size: 12px
 
-.scroll-in
+main.bg
+	background:
+		image: url('images/bg_a.png')
+		position: right 42px
+		size: 812px
+		repeat: no-repeat
+h2.corner-title
+	font-size: 45px
 	position: relative
-	top: 30px
-	opacity: 0
-	transition: all 1s
-	&.scroll-in-show
-		top: 0
-		opacity: 1
+	&--typeA
+		span
+			font-size: 21px
+			font-family: v.$main-font
+			display: block
+			margin-top: 25px
+	&--typeB
+		padding-bottom: 26px
+		border-bottom: 3px solid v.$black
+		&::before,
+		&::after
+			content: ''
+			display: block
+			height: 3px
+			position: absolute
+			right: 0
+			bottom: 0
+		&::before
+			background: v.$red
+			width: 500px
+		&::after
+			background: v.$gray
+			width: 200px

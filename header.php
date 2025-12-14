@@ -12,20 +12,13 @@
 </head>
 
 <body <?php body_class(); ?>>
-
-    <?php
-    // global $template; // テンプレートファイルのパスを取得
-    // $temp_name = basename($template); // パスの最後の名前（ファイル名）を取得
-    // echo '現在使用しているテンプレートファイル：'.$temp_name; // ファイル名の表示
-    ?>
-
     <header class="header">
         <div class="header__inner">
-            <div class="header__logo">
+            <h1 class="header__logo">
                 <a href="<?php echo home_url(); ?>">
                     <img src="<?php echo $path ?>/images/logo.png" alt="<?php bloginfo('name'); ?>" class="img-responsive">
                 </a>
-            </div>
+            </h1>
             <nav class="header__nav">
                 <ul class="header__utilityNav utilityNav">
                     <li class="utilityNav__item"><a href="/contact" class="utilityNav__link">お問い合わせ</a></li>

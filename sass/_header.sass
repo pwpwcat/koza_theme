@@ -4,6 +4,9 @@
 
 .header
 	padding: 0 200px 0
+	position: fixed
+	top: 0
+	width: 100%
 	&__inner
 		display: flex
 		justify-content: space-between
@@ -27,8 +30,19 @@
 			text-align: center
 			width: 150px
 			background: v.$main
+			border: 1px solid v.$main
+			transition: .3s
 			&:last-child
 				background: v.$sub
+				border: 1px solid v.$sub
+			&:hover
+				background: v.$white
+				.utilityNav__link
+					color: v.$main
+					opacity: 1
+				&:last-child
+					.utilityNav__link
+						color: v.$sub
 		&__link
 			display: block
 			color: v.$white
