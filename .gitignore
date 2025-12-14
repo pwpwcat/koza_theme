@@ -1,0 +1,16 @@
+  # WordPress
+  node_modules/
+  *.log
+
+  # Sass/CSS
+  *.css.map
+  *.sass.min.css
+  *.sass.min.css.map
+
+  # OS
+  .DS_Store
+  Thumbs.db
+
+  # IDE
+  .vscode/
+  .idea/

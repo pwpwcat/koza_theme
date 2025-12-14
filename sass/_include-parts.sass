@@ -1,0 +1,72 @@
+@charset "utf-8"
+@use "setting" as s
+
+// 全ページ共通クラス
+
+.pc-display
+	@include s.sp()
+		display: none
+
+.sp-display
+	@include s.pc()
+		display: none
+
+.l-wrap
+	@include s.sp()
+		padding-top: 63px
+
+.l-inner
+	width: 100%
+	padding: 0 15px
+	@include s.pc()
+		max-width: 80vw
+		margin: 0 auto
+		padding: 0 40px
+	&.sm
+		@include s.pc()
+			max-width: 800px
+
+.iframe
+	position: relative
+	padding-bottom: 56.25%
+	height: 0
+	overflow: hidden
+	iframe
+		position: absolute
+		top: 0
+		left: 0
+		width: 100%
+		height: 100%
+
+.breadcrumbs
+	display: flex
+	align-items: center
+	padding-top: 15px
+
+	& > span
+		margin: 0 7px
+		font-size: 12px
+		position: relative
+		top: 2px
+
+		@include s.sp()
+			top: 1px
+
+		&:first-child
+			margin-left: 0
+
+	.post
+		color: #333
+
+	a
+		color: #777
+		font-size: 12px
+
+.scroll-in
+	position: relative
+	top: 30px
+	opacity: 0
+	transition: all 1s
+	&.scroll-in-show
+		top: 0
+		opacity: 1

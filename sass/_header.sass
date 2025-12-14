@@ -1,0 +1,56 @@
+@charset "utf-8"
+@use "setting" as s
+@use "variables" as v
+
+.header
+	z-index: 10
+	width: 100%
+	position: fixed
+
+	&__inner
+		display: flex
+		justify-content: space-between
+		align-items: center
+		padding: 12px 0
+		height: 39px
+		background-color: v.$main
+
+		@media (min-width: 992px)
+			padding: 0 30px
+			height: 54px
+
+	&__logo
+		width: 150px
+		display: none
+
+		@media (min-width: 992px)
+			width: 195px
+			display: block
+
+	&__left
+		position: relative
+
+	&__sns
+		position: unset
+		display: flex
+		align-items: center
+		justify-content: right
+		top: -5px
+
+		@media (min-width: 992px)
+			position: relative
+
+	&__headNav
+		display: none
+
+		@media (min-width: 992px)
+			display: flex
+
+	.headNav
+		&__item
+			list-style: none
+
+			a
+				color: v.$white
+				display: block
+				padding: 20px 10px
