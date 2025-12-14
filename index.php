@@ -2,39 +2,43 @@
 <?php $path = get_template_directory_uri(); ?>
 
 <main id="top">
-    <div class="main-mv"></div>
+    <div class="main-mv">
+        <div class="main-mv__image">
+            <img src="<?php echo $path ?>/images/mv.jpg" alt="クラウド会計の導入はお任せください">
+        </div>
+    </div>
     <section class="main-pickup">
         <div class="l-inner">
             <h2>ピックアップ<span>PICK UP</span></h2>
-            <ul>
-                <li>
-                    <a href="">
-                        <div>
+            <ul class="main-pickup__list">
+                <li class="main-pickup__item">
+                    <a href="" class="main-pickup__link">
+                        <div class="main-pickup__image">
                             <img src="" alt="">
                         </div>
-                        <div>
-                            <p>インボイス制度を「ゲームでわかり
+                        <div class="main-pickup__content">
+                            <p class="main-pickup__text">インボイス制度を「ゲームでわかり
                                 やすく」に挑戦</p>
                         </div>
                     </a>
                 </li>
-                <li>
-                    <a href="">
-                        <div>
+                <li class="main-pickup__item">
+                    <a href="" class="main-pickup__link">
+                        <div class="main-pickup__image">
                             <img src="" alt="">
                         </div>
-                        <div>
-                            <p>地域密着型の会計事務所の取組み</p>
+                        <div class="main-pickup__content">
+                            <p class="main-pickup__text">地域密着型の会計事務所の取組み</p>
                         </div>
                     </a>
                 </li>
-                <li>
-                    <a href="">
-                        <div>
+                <li class="main-pickup__item">
+                    <a href="" class="main-pickup__link">
+                        <div class="main-pickup__image">
                             <img src="" alt="">
                         </div>
-                        <div>
-                            <p>TikTokで税務情報を発信開始</p>
+                        <div class="main-pickup__content">
+                            <p class="main-pickup__text">TikTokで税務情報を発信開始</p>
                         </div>
                     </a>
                 </li>

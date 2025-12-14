@@ -63,18 +63,13 @@ main {
 
 .l-inner {
   width: 100%;
+  margin: 0 auto;
   padding: 0 15px;
 }
 @media (min-width: 767px) {
   .l-inner {
-    max-width: 80vw;
-    margin: 0 auto;
+    max-width: 1220px;
     padding: 0 40px;
-  }
-}
-@media (min-width: 767px) {
-  .l-inner.sm {
-    max-width: 800px;
   }
 }
 
@@ -126,21 +121,21 @@ main.bg {
   background-repeat: no-repeat;
 }
 
-h2.corner-title {
+h2.page-title {
   font-size: 45px;
   position: relative;
 }
-h2.corner-title--typeA span {
+h2.page-title--typeA span {
   font-size: 21px;
   font-family: Yu Gothic UI, sans-serif;
   display: block;
   margin-top: 25px;
 }
-h2.corner-title--typeB {
+h2.page-title--typeB {
   padding-bottom: 26px;
   border-bottom: 3px solid #000;
 }
-h2.corner-title--typeB::before, h2.corner-title--typeB::after {
+h2.page-title--typeB::before, h2.page-title--typeB::after {
   content: "";
   display: block;
   height: 3px;
@@ -148,11 +143,11 @@ h2.corner-title--typeB::before, h2.corner-title--typeB::after {
   right: 0;
   bottom: 0;
 }
-h2.corner-title--typeB::before {
+h2.page-title--typeB::before {
   background: #ED1C24;
   width: 500px;
 }
-h2.corner-title--typeB::after {
+h2.page-title--typeB::after {
   background: #999999;
   width: 200px;
 }
@@ -162,6 +157,7 @@ h2.corner-title--typeB::after {
   position: fixed;
   top: 0;
   width: 100%;
+  z-index: 10;
 }
 .header__inner {
   display: flex;
@@ -298,6 +294,86 @@ h2.corner-title--typeB::after {
   display: block;
   font-size: 14px;
   margin-top: 75px;
+}
+
+#top {
+  padding-top: unset;
+}
+#top section {
+  margin-bottom: 167px;
+}
+#top section h2 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 400;
+  margin-bottom: 54px;
+}
+#top section h2 span {
+  display: block;
+  font-size: 14px;
+  margin-top: 16px;
+  color: #6CA0FF;
+}
+
+.main-mv {
+  height: 100dvh;
+  overflow: hidden;
+  margin-bottom: 140px;
+}
+.main-mv::before {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("images/veil.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  z-index: 1;
+}
+.main-mv__image {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.main-mv__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.main-pickup__list {
+  display: flex;
+  justify-content: center;
+  gap: 44px;
+}
+.main-pickup__item {
+  width: calc(33.3333333333% - 29.33px);
+}
+.main-pickup__link {
+  display: block;
+  border-radius: 50px;
+  box-shadow: 7px 7px 5px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+.main-pickup__image {
+  aspect-ratio: 350/207;
+  overflow: hidden;
+}
+.main-pickup__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.main-pickup__content {
+  padding: 16px 26px 0;
+  height: 100px;
 }
 
 /*# sourceMappingURL=style.css.map */
