@@ -26,13 +26,13 @@
                 </ul>
                 <ul class="header__mainNav mainNav">
                     <li class="mainNav__item">
-                        <a href="" class="mainNav__link">料金・サービス<span class="mainNav__en">PRICE / SERVICE</span></a>
+                        <a href="/price_service" class="mainNav__link">料金・サービス<span class="mainNav__en">PRICE / SERVICE</span></a>
                     </li>
                     <li class="mainNav__item">
-                        <a href="" class="mainNav__link">事務所紹介<span class="mainNav__en">OFFICE</span></a>
+                        <a href="/about" class="mainNav__link">事務所紹介<span class="mainNav__en">OFFICE</span></a>
                     </li>
                     <li class="mainNav__item">
-                        <a href="" class="mainNav__link">お知らせ<span class="mainNav__en">NEWS</span></a>
+                        <a href="/news" class="mainNav__link">お知らせ<span class="mainNav__en">NEWS</span></a>
                     </li>
                     <li class="mainNav__item contact">
                         <a href="tel:098-933-6331">

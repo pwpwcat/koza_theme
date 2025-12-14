@@ -258,6 +258,7 @@ h2.page-title--typeB::after {
   width: 150px;
   background: #6CA0FF;
   border: 1px solid #6CA0FF;
+  border-top: unset !important;
   transition: 0.3s;
 }
 .header .utilityNav__item:last-child {
@@ -298,6 +299,7 @@ h2.page-title--typeB::after {
   color: #000;
 }
 .header .mainNav__item.contact svg {
+  width: 162px;
   margin-left: 30px;
 }
 .header .mainNav__link {
