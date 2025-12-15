@@ -343,7 +343,7 @@ h2.page-title--typeB::after {
   margin-top: 20px;
 }
 .footer__right {
-  width: 255px;
+  width: 300px;
   text-align: right;
 }
 .footer__sns {
@@ -631,6 +631,178 @@ h2.page-title--typeB::after {
 }
 .main-price__feeUnit.black {
   color: #000;
+}
+
+#about {
+  padding-top: unset;
+}
+#about section h3 {
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 50px;
+  font-weight: 900;
+}
+#about section h3 span {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  font-family: Yu Gothic UI, sans-serif;
+}
+
+.about-mv {
+  height: 100dvh;
+  overflow: hidden;
+  margin-bottom: 140px;
+  position: relative;
+}
+.about-mv::before {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("images/veil.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  z-index: 1;
+}
+.about-mv__image {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.about-mv__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.about-mv__name {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 60px;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: 3px;
+  z-index: 2;
+}
+
+.about-mission {
+  margin-bottom: 600px;
+}
+.about-mission__content {
+  display: flex;
+  gap: 175px;
+}
+.about-mission__left {
+  width: 42%;
+}
+.about-mission__heading {
+  margin-bottom: 82px;
+}
+.about-mission__profile {
+  margin-right: 0;
+}
+.about-mission__info {
+  margin-top: 32px;
+}
+.about-mission__name {
+  line-height: 2;
+}
+.about-mission__name span {
+  font-weight: bold;
+  display: block;
+}
+.about-mission__positionLabel {
+  margin-top: 40px;
+}
+.about-mission__position {
+  line-height: 1.6;
+}
+.about-mission__catchphrase {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 2.2;
+  margin-bottom: 96px;
+}
+.about-mission__text {
+  line-height: 2.2;
+  padding: 0 0 0 16px;
+}
+
+.about-policy {
+  margin-bottom: 300px;
+}
+.about-policy__image {
+  width: 85%;
+  max-width: 1530px;
+}
+.about-policy__content {
+  width: 95%;
+  margin: -50px auto 0;
+  text-align: right;
+}
+.about-policy__list {
+  margin-top: 25px;
+}
+.about-policy__item {
+  line-height: 2.2;
+}
+
+.about-outline {
+  margin-bottom: 153px;
+}
+.about-outline .l-inner {
+  max-width: 940px;
+}
+.about-outline__heading {
+  text-align: center;
+  margin-bottom: 32px;
+}
+.about-outline__table {
+  margin-bottom: 60px;
+}
+.about-outline__row {
+  display: flex;
+  align-items: center;
+}
+.about-outline__label {
+  width: 108px;
+  height: 120px;
+  font-weight: 400;
+  border-top: 2px solid #B3B3B3;
+  margin-right: 25px;
+  display: flex;
+  align-items: center;
+}
+.about-outline__label span {
+  display: block;
+}
+.about-outline__data {
+  height: 120px;
+  width: 100%;
+  padding: 42px 0;
+  line-height: 1.8;
+  border-top: 1px solid #B3B3B3;
+  display: flex;
+  align-items: center;
+}
+.about-outline__data span {
+  display: block;
+  width: 100%;
+}
+.about-outline__map {
+  width: 100%;
+  aspect-ratio: 938/450;
+}
+.about-outline__map iframe {
+  width: 100%;
+  height: 100%;
 }
 
 /*# sourceMappingURL=style.css.map */
