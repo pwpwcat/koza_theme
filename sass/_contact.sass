@@ -1,0 +1,249 @@
+@charset "utf-8"
+@use "variables" as v
+
+// ========================================
+// Contact Page Styles
+// ========================================
+
+// Contact Section
+#contact
+  min-height: 100vh
+  padding-bottom: 80px
+
+.contact-section
+  background-color: v.$white
+  padding: 0 40px
+  border-radius: 8px
+
+  @media (max-width: 768px)
+    padding: 40px 20px
+    margin-top: 20px
+
+// Contact Header
+.contact-header
+  text-align: left
+  margin-bottom: 118px
+
+  &__title
+    font-size: 36px
+    font-weight: 700
+    color: v.$black
+    margin-bottom: 10px
+    line-height: 1.2
+
+    @media (max-width: 768px)
+      font-size: 28px
+
+  &__subtitle
+    font-size: 14px
+    color: #666
+    letter-spacing: 0.1em
+    margin: 0
+
+// Contact Form Notice
+.contact-form-notice
+  padding: 20px
+  background-color: #fff3cd
+  border: 1px solid #ffc107
+  border-radius: 4px
+  margin: 20px 0
+
+  p
+    margin: 0
+    color: #856404
+    font-size: 14px
+
+// Contact Form Intro
+.contact-form__intro
+  margin-bottom: 40px
+  padding-bottom: 30px
+  border-bottom: 1px solid #e0e0e0
+
+  p
+    font-size: 16px
+    line-height: 1.8
+    color: #333
+    margin: 0
+
+    @media (max-width: 768px)
+      font-size: 14px
+
+  @media (max-width: 768px)
+    br
+      display: none
+
+// Contact Form Field
+.contact-form__field
+  display: grid
+  grid-template-columns: 280px 1fr
+  gap: 20px
+  padding-bottom: 25px
+  align-items: start
+
+  &--textarea
+    align-items: start
+
+  @media (max-width: 768px)
+    grid-template-columns: 1fr
+    gap: 10px
+    margin-bottom: 20px
+
+// Contact Form Label
+.contact-form__label
+  font-size: 16px
+  color: #333
+  font-weight: 500
+  display: flex
+  align-items: center
+  justify-content: space-between
+  gap: 8px
+  padding-top: 12px
+
+  @media (max-width: 768px)
+    font-size: 14px
+    padding-top: 0
+
+// Required Badge
+.contact-form__required
+  display: inline-block
+  background-color: #FF7BAC
+  color: v.$white
+  font-size: 12px
+  padding: 4px 10px
+  border-radius: 3px
+  font-weight: 500
+  line-height: 1
+
+// Contact Form Input
+.contact-form__input
+  width: 100%
+
+// Text Input, Select, Textarea Styles
+.contact-form__text,
+.contact-form__select,
+.contact-form__textarea,
+.wpcf7-form-control.wpcf7-text,
+.wpcf7-form-control.wpcf7-email,
+.wpcf7-form-control.wpcf7-tel,
+.wpcf7-form-control.wpcf7-select,
+.wpcf7-form-control.wpcf7-textarea
+  width: 100%
+  padding: 12px 16px
+  border: 1px solid #ddd
+  border-radius: 4px
+  font-size: 16px
+  font-family: v.$main-font
+  background-color: v.$white
+  transition: border-color 0.3s, box-shadow 0.3s
+  box-sizing: border-box
+
+  &:focus
+    outline: none
+    border-color: v.$blue
+    box-shadow: 0 0 0 3px rgba(108, 160, 255, 0.1)
+
+// Textarea Specific
+.contact-form__textarea,
+.wpcf7-form-control.wpcf7-textarea
+  min-height: 200px
+  resize: vertical
+
+// Select Specific
+.contact-form__select,
+.wpcf7-form-control.wpcf7-select
+  cursor: pointer
+  appearance: none
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23333' d='M6 8L0 0h12z'/%3E%3C/svg%3E")
+  background-repeat: no-repeat
+  background-position: right 16px center
+  background-size: 12px
+  padding-right: 40px
+
+// Placeholder Styles
+.contact-form__text::placeholder,
+.contact-form__textarea::placeholder,
+.wpcf7-form-control::placeholder
+  color: v.$gray
+  font-size: 14px
+
+// Submit Button Container
+.contact-form__submit
+  text-align: center
+  margin-top: 40px
+
+// Submit Button
+.contact-form__button,
+.wpcf7-form-control.wpcf7-submit
+  background-color: v.$blue
+  color: v.$white
+  font-size: 36px
+  font-weight: 600
+  padding: 16px 80px
+  border: none
+  border-radius: 15px
+  cursor: pointer
+  transition: all 0.3s
+  min-width: 380px
+
+  &:hover
+    background-color: #5890EE
+    box-shadow: 0 6px 16px rgba(108, 160, 255, 0.4)
+    transform: translateY(-2px)
+
+  &:active
+    transform: translateY(0)
+
+  @media (max-width: 768px)
+    width: 100%
+    padding: 14px 40px
+    font-size: 16px
+
+// Contact Form 7 Validation Messages
+.wpcf7-not-valid-tip
+  color: #dc3545
+  font-size: 13px
+  margin-top: 5px
+  display: block
+
+.wpcf7-validation-errors,
+.wpcf7-acceptance-missing
+  border: 2px solid #dc3545
+  background-color: #f8d7da
+  color: #721c24
+  padding: 15px
+  margin: 20px 0
+  border-radius: 4px
+
+.wpcf7-mail-sent-ok
+  border: 2px solid #28a745
+  background-color: #d4edda
+  color: #155724
+  padding: 15px
+  margin: 20px 0
+  border-radius: 4px
+
+// Loading Spinner
+.wpcf7 form.submitting .wpcf7-submit
+  opacity: 0.7
+  cursor: not-allowed
+
+.wpcf7 form .ajax-loader
+  display: inline-block
+  margin-left: 10px
+  vertical-align: middle
+
+// Invalid Field
+.wpcf7-form-control.wpcf7-not-valid
+  border-color: #dc3545
+
+  &:focus
+    border-color: #dc3545
+    box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.1)
+
+// Reset Contact Form 7 Default Styles
+.wpcf7 form
+  p
+    margin: 0
+
+  br
+    display: none
