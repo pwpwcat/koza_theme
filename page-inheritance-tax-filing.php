@@ -1,7 +1,7 @@
 <?php get_header(); ?>
 <?php $path = get_template_directory_uri(); ?>
 
-<main id="pages" class="pages inheritance-tax-filing bg">
+<main id="services" class="services inheritance-tax-filing bg">
     <div class="l-inner">
         <h2 class="page-title page-title--typeA">
             相続税の申告<span>OUR SERVICES</span>

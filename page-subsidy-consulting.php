@@ -1,7 +1,7 @@
 <?php get_header(); ?>
 <?php $path = get_template_directory_uri(); ?>
 
-<main id="pages" class="pages subsidy-consulting bg">
+<main id="services" class="services subsidy-consulting bg">
     <div class="l-inner">
         <h2 class="page-title page-title--typeA">
             補助金コンサルティング<span>OUR SERVICES</span>

@@ -1,7 +1,7 @@
 <?php get_header(); ?>
 <?php $path = get_template_directory_uri(); ?>
 
-<main id="pages" class="pages tax-accounting-advisory bg">
+<main id="services" class="services tax-accounting-advisory bg">
     <div class="l-inner">
         <h2 class="page-title page-title--typeA">
             税務・会計顧問<span>OUR SERVICES</span>

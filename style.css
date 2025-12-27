@@ -139,6 +139,7 @@ h2.page-title--typeA span {
 h2.page-title--typeB {
   padding-bottom: 26px;
   border-bottom: 3px solid #000;
+  margin-bottom: 185px;
 }
 h2.page-title--typeB::before, h2.page-title--typeB::after {
   content: "";
@@ -146,7 +147,7 @@ h2.page-title--typeB::before, h2.page-title--typeB::after {
   height: 3px;
   position: absolute;
   right: 0;
-  bottom: 0;
+  bottom: -3px;
 }
 h2.page-title--typeB::before {
   background: #ED1C24;
@@ -811,7 +812,7 @@ h2.page-title--typeB::after {
 /* ********************** */
 /* services内の共通パーツ */
 /* ********************** */
-.pages {
+.services {
   padding-bottom: 167px;
 }
 
@@ -1266,6 +1267,144 @@ h2.page-title--typeB::after {
 .cloud-accounting-setup-recommendation__linkText span {
   display: block;
   color: #6CA0FF;
+}
+
+.pages {
+  padding-bottom: 167px;
+}
+
+.local-office-contents {
+  margin-bottom: 150px;
+}
+.local-office-contents h3 {
+  position: relative;
+  padding-left: 20px;
+  font-size: 24px;
+  margin-bottom: 52px;
+}
+.local-office-contents h3::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 6px;
+  height: 25px;
+  background: #ED1C24;
+}
+.local-office-contents__image-list {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 45px;
+}
+.local-office-contents__image-list li {
+  width: calc((100% - 90px) / 3);
+}
+
+/* News Archive Styles */
+.news-list {
+  padding: 60px 0 100px;
+}
+
+.news-archive__list {
+  margin-bottom: 60px;
+}
+.news-archive__item {
+  border-bottom: 1px solid #B3B3B3;
+}
+.news-archive__item:last-child {
+  border-bottom: none;
+}
+.news-archive__inner {
+  padding: 21px 0;
+  display: flex;
+  gap: 64px;
+  position: relative;
+}
+.news-archive__meta {
+  width: 277px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.news-archive__date {
+  display: flex;
+  font-size: 16px;
+  color: #999999;
+}
+.news-archive__date svg {
+  width: 16px;
+  position: relative;
+  top: -2px;
+  margin-right: 2px;
+}
+.news-archive__date svg path {
+  fill: #999999;
+}
+.news-archive__tag {
+  font-size: 12px;
+  color: #fff;
+  display: inline-block;
+  background: #6CA0FF;
+  padding: 4px 10px;
+  border-radius: 100vmax;
+}
+.news-archive__title {
+  width: calc(100% - 173px);
+}
+.news-archive__title > a {
+  color: #000;
+  display: block;
+  height: 100%;
+  position: relative;
+}
+.news-archive__title span {
+  display: block;
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+.no-posts {
+  text-align: center;
+  padding: 80px 0;
+  font-size: 18px;
+  color: #666;
+}
+
+/* Pagination Styles */
+.pagination {
+  margin-top: 60px;
+}
+.pagination .nav-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.pagination .page-numbers {
+  display: inline-block;
+  padding: 8px 16px;
+  background: #fff;
+  border: 1px solid #B3B3B3;
+  color: #000;
+  text-decoration: none;
+  transition: all 0.3s;
+  min-width: 45px;
+  text-align: center;
+}
+.pagination .page-numbers:hover {
+  background: #6CA0FF;
+  color: #fff;
+  border-color: #6CA0FF;
+}
+.pagination .page-numbers.current {
+  background: #6CA0FF;
+  color: #fff;
+  border-color: #6CA0FF;
+}
+.pagination .page-numbers.prev, .pagination .page-numbers.next {
+  padding: 8px 20px;
 }
 
 /*# sourceMappingURL=style.css.map */

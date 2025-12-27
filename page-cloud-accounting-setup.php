@@ -1,7 +1,7 @@
 <?php get_header(); ?>
 <?php $path = get_template_directory_uri(); ?>
 
-<main id="pages" class="pages cloud-accounting-setup">
+<main id="services" class="services cloud-accounting-setup">
     <div class="l-inner">
         <div class="cloud-accounting-setup-mv">
             <h2 class="page-title page-title--typeA">

@@ -1,0 +1,90 @@
+@charset "utf-8"
+@use "setting" as s
+@use "variables" as v
+
+/* News Archive Styles */
+.news-list
+	padding: 60px 0 100px
+
+.news-archive
+	&__list
+		margin-bottom: 60px
+	&__item
+		border-bottom: 1px solid v.$border-color
+		&:last-child
+			border-bottom: none
+	&__inner
+		padding: 21px 0
+		display: flex
+		gap: 64px
+		position: relative
+	&__meta
+		width: 277px
+		display: flex
+		align-items: center
+		gap: 32px
+	&__date
+		display: flex
+		font-size: 16px
+		color: v.$gray
+		svg
+			width: 16px
+			position: relative
+			top: -2px
+			margin-right: 2px
+			path
+				fill: v.$gray
+	&__tag
+		font-size: 12px
+		color: v.$white
+		display: inline-block
+		background: v.$main
+		padding: 4px 10px
+		border-radius: 100vmax
+	&__title
+		width: calc(100% - 173px)
+		& > a
+			color: v.$text-color
+			display: block
+			height: 100%
+			position: relative
+		span
+			display: block
+			font-size: 16px
+			margin-top: 8px
+
+.no-posts
+	text-align: center
+	padding: 80px 0
+	font-size: 18px
+	color: #666
+
+/* Pagination Styles */
+.pagination
+	margin-top: 60px
+	.nav-links
+		display: flex
+		justify-content: center
+		align-items: center
+		gap: 10px
+	.page-numbers
+		display: inline-block
+		padding: 8px 16px
+		background: v.$white
+		border: 1px solid v.$border-color
+		color: v.$black
+		text-decoration: none
+		transition: all 0.3s
+		min-width: 45px
+		text-align: center
+		&:hover
+			background: v.$main
+			color: v.$white
+			border-color: v.$main
+		&.current
+			background: v.$main
+			color: v.$white
+			border-color: v.$main
+		&.prev,
+		&.next
+			padding: 8px 20px

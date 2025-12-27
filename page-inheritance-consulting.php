@@ -1,7 +1,7 @@
 <?php get_header(); ?>
 <?php $path = get_template_directory_uri(); ?>
 
-<main id="pages" class="pages inheritance-consulting">
+<main id="services" class="services inheritance-consulting">
     <div class="l-inner">
         <div class="inheritance-consulting-mv">
             <h2 class="page-title page-title--typeA">
