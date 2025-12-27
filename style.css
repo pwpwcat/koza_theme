@@ -1067,4 +1067,205 @@ h2.page-title--typeB::after {
   text-align: right;
 }
 
+.inheritance-consulting-mv {
+  display: flex;
+  justify-content: space-between;
+}
+.inheritance-consulting-mv .page-title {
+  width: 50%;
+}
+.inheritance-consulting-mv__image {
+  width: 50%;
+  max-width: 670px;
+  margin-top: -120px;
+  margin-left: 100px;
+}
+.inheritance-consulting-contents {
+  margin-top: 224px;
+}
+.inheritance-consulting-contents__list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 137px;
+}
+.inheritance-consulting-contents__list > li {
+  width: calc(33.3333333333% - 137px);
+}
+.inheritance-consulting-contents__list > li h3 {
+  text-align: center;
+  margin: 15px 0 28px;
+}
+.inheritance-consulting-contents__list > li h3 span {
+  color: #6CA0FF;
+}
+.inheritance-consulting-contents__list > li ul {
+  margin-bottom: 28px;
+}
+.inheritance-consulting-contents__list > li li {
+  line-height: 2;
+}
+.inheritance-consulting-contents__list > li p {
+  font-size: 12px;
+}
+.inheritance-consulting-note {
+  position: relative;
+  margin-top: 260px;
+  background-color: #EDF1F7;
+  padding-top: 230px;
+  padding-bottom: 440px;
+}
+.inheritance-consulting-note::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 115px;
+  background-color: #EDF1F7;
+  clip-path: polygon(100% 0, 100% 100%, 0 100%);
+  position: absolute;
+  top: -115px;
+  left: 0;
+}
+.inheritance-consulting-note::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 115px;
+  background-color: #00C6C5;
+  clip-path: polygon(0 0, 100% 100%, 0 100%);
+  position: absolute;
+  top: -115px;
+  right: 0;
+  z-index: -1;
+}
+.inheritance-consulting-note .l-inner {
+  max-width: 756px;
+  margin: 0 auto;
+}
+.inheritance-consulting-note .l-inner h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 84px;
+}
+.inheritance-consulting-note .l-inner p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.cloud-accounting-setup-mv {
+  display: flex;
+  justify-content: space-between;
+}
+.cloud-accounting-setup-mv .page-title {
+  width: 50%;
+}
+.cloud-accounting-setup-mv__image {
+  width: 50%;
+  max-width: 670px;
+  margin-top: -120px;
+  margin-left: 100px;
+}
+.cloud-accounting-setup-introduction {
+  background: #B3B3B3;
+  padding: 50px 0;
+  position: relative;
+  margin-top: 170px;
+}
+.cloud-accounting-setup-introduction::before {
+  content: "";
+  display: block;
+  width: 90px;
+  height: 44px;
+  background-color: #B3B3B3;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  position: absolute;
+  bottom: -44px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.cloud-accounting-setup-introduction h3 {
+  font-weight: 600;
+  text-align: center;
+  font-size: 36px;
+}
+.cloud-accounting-setup-introduction h3 span {
+  color: #FCEE21;
+}
+.cloud-accounting-setup-introduction__contents {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  max-width: 730px;
+  margin: 8px auto 0;
+}
+.cloud-accounting-setup-introduction__image {
+  width: 30%;
+}
+.cloud-accounting-setup-introduction__list {
+  width: 70%;
+  margin-top: 36px;
+}
+.cloud-accounting-setup-introduction__list li {
+  background-color: #fff;
+  border-radius: 15px;
+  text-align: center;
+  padding: 16px 0;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+.cloud-accounting-setup-contents {
+  padding-top: 82px;
+  max-width: 765px;
+  margin: 0 auto;
+}
+.cloud-accounting-setup-contents h3 {
+  font-size: 34px;
+  text-align: center;
+  line-height: 1.6;
+  margin-bottom: 114px;
+}
+.cloud-accounting-setup-contents h3 span {
+  display: block;
+  font-size: 18px;
+}
+.cloud-accounting-setup-contents__list li {
+  display: flex;
+  margin-bottom: 60px;
+}
+.cloud-accounting-setup-contents__point {
+  background: #6CA0FF;
+  color: #fff;
+  border-radius: 100vmax;
+  height: fit-content;
+  padding: 4px 12px;
+}
+.cloud-accounting-setup-contents__detail {
+  width: 100%;
+  margin-left: 14px;
+}
+.cloud-accounting-setup-contents__detail h4 {
+  font-size: 24px;
+  margin-bottom: 24px;
+}
+.cloud-accounting-setup-recommendation {
+  padding: 200px 0;
+}
+.cloud-accounting-setup-recommendation p {
+  text-align: center;
+  font-size: 18px;
+  line-height: 2;
+  margin: 0 auto 46px;
+}
+.cloud-accounting-setup-recommendation__linkText {
+  font-size: 36px;
+  font-weight: 600;
+  text-align: center;
+  color: black;
+  line-height: 2;
+}
+.cloud-accounting-setup-recommendation__linkText span {
+  display: block;
+  color: #6CA0FF;
+}
+
 /*# sourceMappingURL=style.css.map */

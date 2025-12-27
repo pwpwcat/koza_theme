@@ -212,3 +212,168 @@
                 p
                     font-size: 14px
                     text-align: right
+
+.inheritance-consulting
+    &-mv
+        display: flex
+        justify-content: space-between
+        .page-title
+            width: 50%
+        &__image
+            width: 50%
+            max-width: 670px
+            margin-top: -120px
+            margin-left: 100px
+    &-contents
+        margin-top: 224px
+        &__list
+            display: flex
+            flex-wrap: wrap
+            justify-content: center
+            gap: 137px
+            & > li
+                width: calc(100% / 3 - 137px)
+                h3
+                    text-align: center
+                    margin: 15px 0 28px
+                    span
+                        color: v.$main
+                ul
+                    margin-bottom: 28px
+                li
+                    line-height: 2
+                p
+                    font-size: 12px
+    &-note
+        position: relative
+        margin-top: 260px
+        background-color: v.$lightGray
+        padding-top: 230px
+        padding-bottom: 440px
+        &::before
+            content: ''
+            display: block
+            width: 100%
+            height: 115px
+            background-color: v.$lightGray
+            clip-path: polygon(100% 0, 100% 100%, 0 100%)
+            position: absolute
+            top: -115px
+            left: 0
+        &::after
+            content: ''
+            display: block
+            width: 100%
+            height: 115px
+            background-color: #00C6C5
+            clip-path: polygon(0 0, 100% 100%, 0 100%)
+            position: absolute
+            top: -115px
+            right: 0
+            z-index: -1
+        .l-inner
+            max-width: 756px
+            margin: 0 auto
+            h3
+                font-size: 24px
+                font-weight: 600
+                margin-bottom: 84px
+            p
+                font-size: 18px
+                line-height: 1.8
+
+.cloud-accounting-setup
+    &-mv
+        display: flex
+        justify-content: space-between
+        .page-title
+            width: 50%
+        &__image
+            width: 50%
+            max-width: 670px
+            margin-top: -120px
+            margin-left: 100px
+    &-introduction
+        background: #B3B3B3
+        padding: 50px 0
+        position: relative
+        margin-top: 170px
+        &::before
+            content: ''
+            display: block
+            width: 90px
+            height: 44px
+            background-color: #B3B3B3
+            clip-path: polygon(0 0, 100% 0, 50% 100%)
+            position: absolute
+            bottom: -44px
+            left: 50%
+            transform: translateX(-50%)
+        h3
+            font-weight: 600
+            text-align: center
+            font-size: 36px
+            span
+                color: #FCEE21
+        &__contents
+            display: flex
+            justify-content: center
+            gap: 28px
+            max-width: 730px
+            margin: 8px auto 0
+        &__image
+            width: 30%
+        &__list
+            width: 70%
+            margin-top: 36px 
+            li
+                background-color: #fff
+                border-radius: 15px
+                text-align: center
+                padding: 16px 0
+                margin-bottom: 10px
+                font-size: 18px
+    &-contents
+        padding-top: 82px
+        max-width: 765px
+        margin: 0 auto
+        h3
+            font-size: 34px
+            text-align: center
+            line-height: 1.6
+            margin-bottom: 114px
+            span
+                display: block
+                font-size: 18px
+        &__list
+            li
+                display: flex
+                margin-bottom: 60px
+        &__point
+            background: v.$main
+            color: #fff
+            border-radius: 100vmax
+            height: fit-content
+            padding: 4px 12px
+        &__detail
+            width: 100%
+            margin-left: 14px
+            h4
+                font-size: 24px
+                margin-bottom: 24px
+    &-recommendation
+        padding: 200px 0
+        p
+            text-align: center
+            font-size: 18px
+            line-height: 2
+            margin: 0 auto 46px
+        &__linkText
+            font-size: 36px
+            font-weight: 600
+            text-align: center
+            color: black
+            line-height: 2
+            span
+                display: block
+                color: v.$main
