@@ -2,7 +2,7 @@
 <?php $path = get_template_directory_uri(); ?>
 
 <main id="top">
-    <div class="main-mv">
+    <div class="main-mv mv">
         <div class="main-mv__image">
             <img src="<?php echo $path ?>/images/mv.jpg" alt="クラウド会計の導入はお任せください">
         </div>
@@ -11,37 +11,57 @@
         <div class="l-inner">
             <h2>ピックアップ<span>PICK UP</span></h2>
             <ul class="main-pickup__list">
-                <li class="main-pickup__item">
-                    <a href="" class="main-pickup__link">
-                        <div class="main-pickup__image">
-                            <img src="" alt="">
-                        </div>
-                        <div class="main-pickup__content">
-                            <p class="main-pickup__text">インボイス制度を「ゲームでわかり
-                                やすく」に挑戦</p>
-                        </div>
-                    </a>
-                </li>
-                <li class="main-pickup__item">
-                    <a href="" class="main-pickup__link">
-                        <div class="main-pickup__image">
-                            <img src="" alt="">
-                        </div>
-                        <div class="main-pickup__content">
-                            <p class="main-pickup__text">地域密着型の会計事務所の取組み</p>
-                        </div>
-                    </a>
-                </li>
-                <li class="main-pickup__item">
-                    <a href="" class="main-pickup__link">
-                        <div class="main-pickup__image">
-                            <img src="" alt="">
-                        </div>
-                        <div class="main-pickup__content">
-                            <p class="main-pickup__text">TikTokで税務情報を発信開始</p>
-                        </div>
-                    </a>
-                </li>
+                <?php
+                // ピックアップ記事を取得（1,2,3の順で表示）
+                $pickup_posts = array();
+                for ($i = 1; $i <= 3; $i++) {
+                    $args = array(
+                        'post_type' => 'post',
+                        'posts_per_page' => 1,
+                        'category_name' => 'news',
+                        'meta_query' => array(
+                            array(
+                                'key' => 'pickup_order',
+                                'value' => $i,
+                                'compare' => '='
+                            )
+                        )
+                    );
+                    $query = new WP_Query($args);
+                    if ($query->have_posts()) {
+                        $pickup_posts[$i] = $query->posts[0];
+                    }
+                    wp_reset_postdata();
+                }
+
+                // 1,2,3の順で表示
+                for ($i = 1; $i <= 3; $i++) :
+                    if (isset($pickup_posts[$i])) :
+                        $post = $pickup_posts[$i];
+                        setup_postdata($post);
+                        $attachment_file = get_field('attachment_file', $post->ID);
+                        $link_url = $attachment_file ? $attachment_file['url'] : get_permalink($post->ID);
+                        $thumbnail = get_the_post_thumbnail_url($post->ID, 'medium');
+                        ?>
+                        <li class="main-pickup__item">
+                            <a href="<?php echo esc_url($link_url); ?>" class="main-pickup__link" <?php echo $attachment_file ? 'target="_blank"' : ''; ?>>
+                                <div class="main-pickup__image">
+                                    <?php if ($thumbnail) : ?>
+                                        <img src="<?php echo esc_url($thumbnail); ?>" alt="<?php echo esc_attr(get_the_title($post->ID)); ?>">
+                                    <?php else : ?>
+                                        <img src="<?php echo $path ?>/images/no-image.jpg" alt="<?php echo esc_attr(get_the_title($post->ID)); ?>">
+                                    <?php endif; ?>
+                                </div>
+                                <div class="main-pickup__content">
+                                    <p class="main-pickup__text"><?php echo esc_html(get_the_title($post->ID)); ?></p>
+                                </div>
+                            </a>
+                        </li>
+                        <?php
+                        wp_reset_postdata();
+                    endif;
+                endfor;
+                ?>
             </ul>
         </div>
     </section>

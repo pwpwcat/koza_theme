@@ -76,6 +76,33 @@ $(function () {
     })
 
     //*************************
+    //** ヘッダーの色変更（MV領域を超えたら）
+    //*************************
+    $(window).on('scroll', function () {
+        // トップページまたは事務所紹介ページの場合のみ実行
+        if ($('body').hasClass('home') || $('body').hasClass('pages-about')) {
+            const scrollPosition = $(this).scrollTop()
+            let mvHeight = 0
+
+            // トップページの場合
+            if ($('body').hasClass('home')) {
+                mvHeight = $('.mv').outerHeight()
+            }
+            // 事務所紹介ページの場合
+            else if ($('body').hasClass('pages-about')) {
+                mvHeight = $('.mv').outerHeight()
+            }
+
+            // MV領域を超えたらクラスを追加
+            if (scrollPosition > mvHeight) {
+                $('.header').addClass('header--scrolled')
+            } else {
+                $('.header').removeClass('header--scrolled')
+            }
+        }
+    })
+
+    //*************************
     //** タブ機能
     //*************************
     const $tabButtons = $('.pages-tabs__button')

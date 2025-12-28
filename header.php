@@ -11,7 +11,14 @@
     <?php wp_head(); ?>
 </head>
 
-<body <?php body_class(); ?>>
+<body <?php
+    $custom_class = '';
+    if (is_page()) {
+        global $post;
+        $custom_class = 'pages-' . $post->post_name;
+    }
+    body_class($custom_class);
+?>>
     <header class="header">
         <div class="header__inner">
             <h1 class="header__logo">

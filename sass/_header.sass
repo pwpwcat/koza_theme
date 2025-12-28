@@ -74,3 +74,17 @@
 			font-size: 12px
 			display: block
 			margin-top: 10px
+
+// Top page and About page white header
+body.home,
+.pages-about
+	.header
+		&:not(.header--scrolled)
+			.mainNav
+				&__link
+					color: v.$white
+				&__item.contact
+					filter: brightness(0) invert(1)
+			.header__logo
+				img
+					filter: brightness(0) invert(1)

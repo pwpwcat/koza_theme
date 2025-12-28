@@ -1,8 +1,8 @@
 <?php get_header(); ?>
 <?php $path = get_template_directory_uri(); ?>
 
-<main id="about">
-    <div class="about-mv">
+<main id="about" class="about">
+    <div class="about-mv mv">
         <div class="about-mv__image">
             <img src="<?php echo $path ?>/images/mv.jpg" alt="クラウド会計の導入はお任せください">
             <h2 class="about-mv__name">税理士 山城 大貴</h2>
